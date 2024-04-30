@@ -1490,7 +1490,7 @@ int ois_creat_sysfs(struct cam_ois_ctrl_t *o_ctrl){
     return 0;
 }
 /*add end for  mmi test funcion*/
-
+#if 0
 void hall_sensitivity_cal_example(struct cam_ois_ctrl_t *o_ctrl)
 {
 	unsigned char project_id = 0;
@@ -1527,3 +1527,4 @@ void hall_sensitivity_cal_example(struct cam_ois_ctrl_t *o_ctrl)
 	printk("[hall_sensitivity_cal] hall sensitivity x = %.1f\r\n", hall_sensitivity_x);
 	printk("[hall_sensitivity_cal] hall sensitivity y = %.1f\r\n", hall_sensitivity_y);
 }
+#endif
